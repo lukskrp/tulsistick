@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_backend"
+
+[project]
+name = "tulsistick"
+version = "0.1.0"
+description = "TulsiOS USB Stick Writer and Formatter"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = ["PyGObject"]
+
+[project.scripts]
+tulsi-stick = "tulsi_stick.cli:main"
+tulsi-stick-app = "tulsi_stick.app:main"
+
+[tool.setuptools.packages.find]
+include = ["tulsi_stick*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=USB Stick Writer
+GenericName=USB Image Writer
+Comment=Write ISO images to USB sticks with verification, and format sticks
+Exec=tulsi-stick-app
+Icon=org.tulsi.Stick
+StartupWMClass=tulsi-stick-app
+Terminal=false
+Categories=Settings;System;GTK;
+Keywords=usb;stick;iso;image;burn;format;mintstick;
+StartupNotify=true
